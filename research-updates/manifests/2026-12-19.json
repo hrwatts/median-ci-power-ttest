@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "manifest_format": "compact-v2",
+  "repository": "hrwatts/median-ci-power-ttest",
+  "logical_date": "2026-12-19",
+  "result": "no_qualifying_material",
+  "generator": {
+    "name": "repository-steward",
+    "version": "0.3.0"
+  },
+  "base_sha": "4233237ab8e6cfdadb8b474a9f584f01f0f57e97",
+  "configuration_sha256": "sha256:e6cb09135d685d3ff9dc08f043f6078e7487a5bcdaa3a0a742258047124e6ddf",
+  "plan_sha256": "sha256:9a9cc986dba2b192a6de851a5389f7bb51aba663015a4e3b3dae4768874f3e7a",
+  "files": [
+    {
+      "path": "research-updates/2026/2026-12-19.md",
+      "sha256": "sha256:727d4b8f0aee31a5c23436f59f0dba3a3e8c5beba8ee88e644cfa8205faff627",
+      "bytes": 346
+    },
+    {
+      "path": "research-updates/index.md",
+      "sha256": "sha256:fb9be21825f96b78041b02903d5ee75678d8959176e9de613228698ba144a7ec",
+      "bytes": 265
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "arxiv-ttest-power",
+      "source_type": "arxiv",
+      "retrieved_at": "2026-12-19T12:34:54.324Z",
+      "request_sha256": "sha256:d484250ffee4a484a54bb189053064c1bc4c409feb8f95446bd7d9303fca340a",
+      "response_sha256": "sha256:4de7af85be1b34ecb645352ba1b93a5f12e212cb5d960ae83e41810611e90430",
+      "response_bytes": 38845
+    },
+    {
+      "source_id": "crossref-ttest-power",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:34:57.072Z",
+      "request_sha256": "sha256:9108795c148101fc2525fb5b7e7b5ddd4759effa287c3ffa41806a8ff6b481cc",
+      "response_sha256": "sha256:00a5a5d83cbd6ec9bf4c08ad416e6dc401b9e153db28dca4870806a9cf214317",
+      "response_bytes": 757737
+    },
+    {
+      "source_id": "crossref-ttest-power",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:02.848Z",
+      "request_sha256": "sha256:d95912478801471985371a6b1ea931ac265206fa4637f6b7b8ac50d4c21bd144",
+      "response_sha256": "sha256:83d6440882d3d66a4ae60ad044d565c9d3d71f75267bec458e0268eaebf25387",
+      "response_bytes": 799906
+    },
+    {
+      "source_id": "crossref-ttest-power",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:06.749Z",
+      "request_sha256": "sha256:2f31b73023fc2b86983fd784a84689f0ab2964889f6e85e44ba90aa06388e1b9",
+      "response_sha256": "sha256:73a2ace95a24760baa040f59fae43cefd1a9c42bf93698186ed5e86238662244",
+      "response_bytes": 894993
+    },
+    {
+      "source_id": "crossref-ttest-power",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:09.542Z",
+      "request_sha256": "sha256:7892caf5e14a17c441957bc3c158703894c927b23bde99e6159f9c5983646dae",
+      "response_sha256": "sha256:33a3cf86a93aa71724fd62ecf8dd5b41552f71dffe37b242056ca58f7241f2c9",
+      "response_bytes": 767634
+    },
+    {
+      "source_id": "crossref-ttest-power",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:12.884Z",
+      "request_sha256": "sha256:b2d474380b3f2a3198f2811467ea334060b317ae66c791989328114137d9c39d",
+      "response_sha256": "sha256:dd08ce5bbc8fd1b6716992facd4d3500a7c08cd478adb5d369e16beaac7bd031",
+      "response_bytes": 790519
+    },
+    {
+      "source_id": "pubmed-ttest-power",
+      "source_type": "pubmed",
+      "retrieved_at": "2026-12-16T18:40:56.403Z",
+      "request_sha256": "sha256:ef3c58c18b1b1a0c3f0dde9675e165afe5d09076a21e95f532f46bf2815221f9",
+      "response_sha256": "sha256:457d47e5b73ad9088c8b18c839ec2ec60359664046018d62c294f327f1638717",
+      "response_bytes": 26076
+    },
+    {
+      "source_id": "pubmed-ttest-power:search",
+      "source_type": "pubmed",
+      "retrieved_at": "2026-12-16T18:40:56.232Z",
+      "request_sha256": "sha256:7388023527c43af2eff8889a333e264808198adb52e93189e070929533ae33d4",
+      "response_sha256": "sha256:66d104ef046a1ff59a149bffcc428e0eb22d8302a5a8de8c1dd028700e1cc3b2",
+      "response_bytes": 414
+    }
+  ],
+  "selection": {
+    "evaluated": 529,
+    "accepted": 0,
+    "rejected": 529,
+    "rejected_by_reason": {
+      "older_than_maximum_age": 529
+    }
+  },
+  "accepted_items": [],
+  "evidence": {
+    "store": "repository-steward",
+    "plan_path": "2026-12-19/hrwatts-median-ci-power-ttest/plans/e6cb09135d685d3ff9dc08f043f6078e7487a5bcdaa3a0a742258047124e6ddf/plan.json",
+    "snapshots_path": "2026-12-19/hrwatts-median-ci-power-ttest/snapshots",
+    "retained_snapshots": 8,
+    "retained_decisions": 529,
+    "content_sha256": "sha256:9a9cc986dba2b192a6de851a5389f7bb51aba663015a4e3b3dae4768874f3e7a"
+  }
+}
